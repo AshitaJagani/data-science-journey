@@ -5,7 +5,7 @@ My structured Data Science learning journey covering Python, NumPy, Pandas, Stat
 ## Learning Progress
 
 - Day 1: Introduction to Data Science — Completed
-- Day 2: Python for Data Science — Upcoming
+- Day 2: Python for Data Science — Completed
 
 ## Author
 
